@@ -1,0 +1,6 @@
+# Only the skills listed here are shared; everything else in this folder stays local.
+/*
+!/.gitignore
+!/README.md
+!/catch-up/
+!/wrap-up/
